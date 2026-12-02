@@ -6,7 +6,7 @@ import ru.itis.repository.UsersRepository;
 import ru.itis.repository.UsersRepositoryJdbcImpl;
 import ru.itis.services.UsersService;
 import ru.itis.services.UsersServiceImpl;
-import sun.jvm.hotspot.gc.shared.CollectedHeapName;
+//import sun.jvm.hotspot.gc.shared.CollectedHeapName;
 import tools.jackson.databind.ObjectMapper;
 
 import javax.servlet.ServletConfig;
